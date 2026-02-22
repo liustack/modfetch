@@ -1,0 +1,53 @@
+{
+  "name": "@liustack/modfetch",
+  "version": "0.1.0",
+  "description": "Secure web fetch CLI bridge for LLM agent workflows",
+  "type": "module",
+  "bin": {
+    "modfetch": "./dist/main.js"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build",
+    "docs:list": "node scripts/docs-list.js"
+  },
+  "files": [
+    "dist",
+    "skills/modfetch/SKILL.md",
+    "skills/modfetch/references"
+  ],
+  "keywords": [
+    "fetch",
+    "web",
+    "cli",
+    "llm",
+    "agent",
+    "ssrf",
+    "modfetch"
+  ],
+  "author": "Leon Liu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liustack/modfetch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liustack/modfetch/issues"
+  },
+  "homepage": "https://github.com/liustack/modfetch#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.7",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4"
+  }
+}
